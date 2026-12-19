@@ -1,0 +1,38 @@
+{
+    "version":  "v1",
+    "blocklist":  [
+
+                  ],
+    "assetlib_auth_method":  "PER_LIBRARY",
+    "data":  [
+                 {
+                     "schema_version":  "1.0.0",
+                     "id":  "thg_3d",
+                     "name":  "THG 3D",
+                     "tagline":  "Thanh công cụ THG: nhập CAD, địa hình, hầm lò, cảnh, render",
+                     "version":  "0.1.23",
+                     "type":  "add-on",
+                     "maintainer":  "Lưu Hải Nam",
+                     "license":  [
+                                     "SPDX:GPL-3.0-or-later"
+                                 ],
+                     "blender_version_min":  "5.1.0",
+                     "copyright":  [
+                                       "2026 Lưu Hải Nam"
+                                   ],
+                     "permissions":  {
+                                         "files":  "Đọc/ghi DXF, thư viện THG (family), ghi ảnh và bản in PDF",
+                                         "network":  "Tải thư viện CC0 khi bấm Tải; kiểm, tải bản cập nhật THG 3D"
+                                     },
+                     "platforms":  [
+                                       "windows-x64"
+                                   ],
+                     "python_versions":  [
+                                             "3.13"
+                                         ],
+                     "archive_url":  "https://github.com/namlh-net/thg-3d/releases/download/v0.1.23/thg_3d-0.1.23.zip",
+                     "archive_size":  14145698,
+                     "archive_hash":  "sha256:25da977358d3c9299777a53c4a112bc145b47d9dd3ed683cce12bf332a309da8"
+                 }
+             ]
+}
