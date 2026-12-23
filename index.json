@@ -10,7 +10,7 @@
                      "id":  "thg_3d",
                      "name":  "THG 3D",
                      "tagline":  "Thanh công cụ THG: nhập CAD, địa hình, hầm lò, cảnh, render",
-                     "version":  "0.1.25",
+                     "version":  "0.1.26",
                      "type":  "add-on",
                      "maintainer":  "Lưu Hải Nam",
                      "license":  [
@@ -30,9 +30,9 @@
                      "python_versions":  [
                                              "3.13"
                                          ],
-                     "archive_url":  "https://github.com/namlh-net/thg-3d/releases/download/v0.1.25/thg_3d-0.1.25.zip",
-                     "archive_size":  14819747,
-                     "archive_hash":  "sha256:715ea382a14fb7920a4d928df5d08847b112cc4a7f393ce065230ec63769ea04"
+                     "archive_url":  "https://github.com/namlh-net/thg-3d/releases/download/v0.1.26/thg_3d-0.1.26.zip",
+                     "archive_size":  14824571,
+                     "archive_hash":  "sha256:314b37e45be6645f33e6030e31dbeed709beb65e8340b0b6b90ae872f5ab3556"
                  }
              ]
 }
